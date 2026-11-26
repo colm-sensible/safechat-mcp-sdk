@@ -2,6 +2,8 @@
 
 Welcome to the **SafeChat Developer Platform**.
 
+> **Full Developer Documentation:** Read the [Zero-PII-Transit Architecture Overview](https://docs.safechat.ie/developers/), [`@safechat/mcp-sdk` Quickstart](https://docs.safechat.ie/developers/mcp-sdk-quickstart), and [Partner Marketplace 5-Point Conformance Spec](https://docs.safechat.ie/developers/partner-marketplace-conformance) at **[docs.safechat.ie](https://docs.safechat.ie/developers/)**.
+
 SafeChat enables law firms, healthcare providers, recruitment agencies, and financial institutions to use AI tools with **zero GDPR / personal-data exposure**.
 
 When you build a tool for the **SafeChat Marketplace**, **SafeChat handles 100% of the privacy compliance, client-side PII scrubbing, customer authentication, and Stripe billing**—so you can focus purely on your domain logic and get paid automatically.
